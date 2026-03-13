@@ -1,0 +1,280 @@
+body {
+    margin: 0px auto;
+    overflow: auto;
+    background-color: #212121;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    height: 80px;
+    background-color: rgb(29, 29, 29);
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+ul.nav-list-1 {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 30px;
+    font-size: 15px;
+}
+
+ul.nav-list-1 li a {
+    text-decoration: none;
+    gap: 20px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+}
+
+.nav-list-1 li a:hover {
+    text-decoration: underline;
+}
+
+ul.logo {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    font-size: 50px;
+}
+
+ul.logo li a {
+    text-decoration: none;
+    gap: 20px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    font-family: "Oswald", sans-serif;
+}
+
+ul.nav-list-2 {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 30px;
+    font-size: 15px;
+}
+
+ul.nav-list-2 li a {
+    text-decoration: none;
+    gap: 20px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+}
+
+.nav-list-2 li a:hover {
+    text-decoration: underline;
+}
+
+section.products {
+    margin-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    position: relative;
+    width: 13em;
+    height: 18em;
+    box-shadow: 0px 1px 13px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 120ms;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 10px;
+    padding-bottom: 3.4em;
+    margin: 40px;
+    border-radius: 0.625em;
+    overflow: hidden;
+}
+
+.card::after {
+    content: "Add to Cart";
+    position: absolute;
+    left: 0;
+    bottom: -60px;
+    background: black;
+    color: #fff;
+    height: 3em;
+    width: 100%;
+    transition: all 80ms;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 0.5em 0.5em;
+}
+
+.card .title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+    position: absolute;
+    left: 0.625em;
+    bottom: 1.875em;
+    font-weight: 400;
+    color: #000;
+  }
+
+  .card .price {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 0.9em;
+    position: absolute;
+    left: 0.625em;
+    bottom: 0.625em;
+    color: #000;
+  }
+
+.card:hover::after {
+    bottom: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+.card:active {
+    transform: scale(0.98);
+    
+}
+
+.card.added::after {
+    content: "Added !";
+    height: 3.125em;
+    opacity: 1;
+    visibility: visible;
+    transition: all 80ms;
+}
+
+.text {
+    max-width: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+}
+
+.image {
+    background: #fff;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 0.625em;
+    overflow: hidden;
+}
+
+.footer-top {
+    background: #f5f6fa;
+    text-align: center;
+    padding: 2rem 0;
+    color: #333;
+}
+
+footer {
+    background-color: rgb(29, 29, 29);
+    color: #ccc;
+    margin-top: 3rem;
+    padding: 2rem 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-col {
+    margin: 1rem;
+}
+
+.footer-col.about {
+    flex: 2;
+    min-width: 250px;
+}
+
+.footer-col.links {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.footer-col ul li a:hover {
+    color: #fff;
+}
+
+.btn2 {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: #ff2d55;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+hr {
+    border: #000;
+    border-top: 1px solid #333;
+    margin: 2rem 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #777;
+}
